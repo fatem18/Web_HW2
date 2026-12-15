@@ -90,3 +90,5 @@ pnpm build
 | [PRD.md](PRD.md) و [AGENTS.md](AGENTS.md) | نیازمندی‌ها و قواعد همکاری روی پروژه |
 
 [گزارش PDF تمرین](report/report.pdf)
+
+[ادرس ریپوی تمرین](https://github.com/fatem18/Web_HW2)
